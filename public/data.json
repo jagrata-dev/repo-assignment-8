@@ -1,0 +1,218 @@
+[
+  {
+    "image": "https://i.ibb.co.com/Tq81qXq1/Facebook-Logo-2023.png",
+    "title": "Facebook",
+    "companyName": "Meta Platforms, Inc.",
+    "id": 1,
+    "description": "Facebook is the world's largest social media platform where you can connect with friends, share photos, updates, and communicate through messages or video calls. It allows you to follow your favorite celebrities, discover new events, and stay updated on news, all in one place.",
+    "size": 60,
+    "reviews": 1000000,
+    "ratingAvg": 4.2,
+    "downloads": 5000000000,
+    "ratings": [
+      { "name": "1 star", "count": 100000 },
+      { "name": "2 star", "count": 150000 },
+      { "name": "3 star", "count": 300000 },
+      { "name": "4 star", "count": 200000 },
+      { "name": "5 star", "count": 250000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/93Tqfbpn/download.png",
+    "title": "YouTube",
+    "companyName": "Google LLC",
+    "id": 2,
+    "description": "YouTube is the go-to platform for streaming videos, watching music, tutorials, vlogs, and more. It allows creators to upload videos and monetize them while offering users an extensive range of content in different categories like education, entertainment, and news.",
+    "size": 100,
+    "reviews": 2000000,
+    "ratingAvg": 4.5,
+    "downloads": 10000000000,
+    "ratings": [
+      { "name": "1 star", "count": 50000 },
+      { "name": "2 star", "count": 70000 },
+      { "name": "3 star", "count": 150000 },
+      { "name": "4 star", "count": 100000 },
+      { "name": "5 star", "count": 180000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/nxH3Jmq/download-1.png",
+    "title": "Twitter",
+    "companyName": "Twitter, Inc.",
+    "id": 3,
+    "description": "Twitter is a microblogging and social networking service where users post and interact with short messages called 'tweets'. It's a platform for breaking news, trends, public discussions, and real-time updates from around the world.",
+    "size": 50,
+    "reviews": 800000,
+    "ratingAvg": 4.0,
+    "downloads": 3000000000,
+    "ratings": [
+      { "name": "1 star", "count": 20000 },
+      { "name": "2 star", "count": 30000 },
+      { "name": "3 star", "count": 60000 },
+      { "name": "4 star", "count": 40000 },
+      { "name": "5 star", "count": 50000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/DH44XLWz/download.jpg",
+    "title": "Instagram",
+    "companyName": "Meta Platforms, Inc.",
+    "id": 4,
+    "description": "Instagram is a photo and video sharing social network where users can post images, create stories, and explore content from friends, brands, and creators. With features like filters and Reels, it’s one of the leading platforms for visual storytelling.",
+    "size": 80,
+    "reviews": 1200000,
+    "ratingAvg": 4.3,
+    "downloads": 5000000000,
+    "ratings": [
+      { "name": "1 star", "count": 30000 },
+      { "name": "2 star", "count": 40000 },
+      { "name": "3 star", "count": 80000 },
+      { "name": "4 star", "count": 60000 },
+      { "name": "5 star", "count": 90000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/yBPxJgcv/download-2.png",
+    "title": "WhatsApp",
+    "companyName": "Meta Platforms, Inc.",
+    "id": 5,
+    "description": "WhatsApp is a messaging app that allows users to send text messages, voice messages, make voice and video calls, and share multimedia. It also supports group chats, location sharing, and more, all with end-to-end encryption.",
+    "size": 50,
+    "reviews": 1500000,
+    "ratingAvg": 4.4,
+    "downloads": 7000000000,
+    "ratings": [
+      { "name": "1 star", "count": 10000 },
+      { "name": "2 star", "count": 15000 },
+      { "name": "3 star", "count": 30000 },
+      { "name": "4 star", "count": 25000 },
+      { "name": "5 star", "count": 40000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/F4CkkkD6/download-3.png",
+    "title": "TikTok",
+    "companyName": "ByteDance Ltd.",
+    "id": 6,
+    "description": "TikTok is a social media app for creating, sharing, and discovering short music videos. It’s known for viral challenges, lip-syncing, and a wide variety of creative content, and has become a global hub for digital content creators.",
+    "size": 70,
+    "reviews": 1800000,
+    "ratingAvg": 4.6,
+    "downloads": 8000000000,
+    "ratings": [
+      { "name": "1 star", "count": 5000 },
+      { "name": "2 star", "count": 7000 },
+      { "name": "3 star", "count": 15000 },
+      { "name": "4 star", "count": 12000 },
+      { "name": "5 star", "count": 20000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/pjQWxBBn/download-4.png",
+    "title": "Snapchat",
+    "companyName": "Snap Inc.",
+    "id": 7,
+    "description": "Snapchat is a multimedia messaging app that allows users to send messages, photos, and videos that disappear after viewing. It’s known for its fun filters, stories, and the Snap Map feature for sharing locations.",
+    "size": 60,
+    "reviews": 900000,
+    "ratingAvg": 4.1,
+    "downloads": 3000000000,
+    "ratings": [
+      { "name": "1 star", "count": 15000 },
+      { "name": "2 star", "count": 20000 },
+      { "name": "3 star", "count": 40000 },
+      { "name": "4 star", "count": 35000 },
+      { "name": "5 star", "count": 50000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/FbQrv41X/download-5.png",
+    "title": "LinkedIn",
+    "companyName": "Microsoft Corporation",
+    "id": 8,
+    "description": "LinkedIn is a business and employment-oriented social media platform. It allows professionals to network, search for jobs, and share insights and content related to their industry.",
+    "size": 90,
+    "reviews": 1100000,
+    "ratingAvg": 4.2,
+    "downloads": 2000000000,
+    "ratings": [
+      { "name": "1 star", "count": 10000 },
+      { "name": "2 star", "count": 15000 },
+      { "name": "3 star", "count": 30000 },
+      { "name": "4 star", "count": 25000 },
+      { "name": "5 star", "count": 40000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/zTfg2dSM/download-6.png",
+    "title": "Pinterest",
+    "companyName": "Pinterest, Inc.",
+    "id": 9,
+    "description": "Pinterest is a visual discovery engine where users can find and save creative ideas on topics such as home decor, fashion, food, and more. Users can create their own boards to organize pins, making it a valuable tool for inspiration.",
+    "size": 80,
+    "reviews": 1300000,
+    "ratingAvg": 4.3,
+    "downloads": 4000000000,
+    "ratings": [
+      { "name": "1 star", "count": 20000 },
+      { "name": "2 star", "count": 25000 },
+      { "name": "3 star", "count": 50000 },
+      { "name": "4 star", "count": 40000 },
+      { "name": "5 star", "count": 60000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/VWX36Zcx/download-7.png",
+    "title": "Spotify",
+    "companyName": "Spotify Technology S.A.",
+    "id": 10,
+    "description": "Spotify is a music streaming service that provides access to millions of songs, podcasts, and videos. It allows users to create playlists, discover new music, and listen to music on-demand with personalized recommendations.",
+    "size": 100,
+    "reviews": 1400000,
+    "ratingAvg": 4.5,
+    "downloads": 6000000000,
+    "ratings": [
+      { "name": "1 star", "count": 8000 },
+      { "name": "2 star", "count": 10000 },
+      { "name": "3 star", "count": 20000 },
+      { "name": "4 star", "count": 15000 },
+      { "name": "5 star", "count": 25000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/BYvx4KX/download-8.png",
+    "title": "Reddit",
+    "companyName": "Advance Publications, Inc.",
+    "id": 11,
+    "description": "Reddit is a social media platform where users can post content, comment, and vote on various topics. It’s organized into different subreddits based on interests such as news, entertainment, technology, and more.",
+    "size": 70,
+    "reviews": 1000000,
+    "ratingAvg": 4.0,
+    "downloads": 2000000000,
+    "ratings": [
+      { "name": "1 star", "count": 12000 },
+      { "name": "2 star", "count": 15000 },
+      { "name": "3 star", "count": 30000 },
+      { "name": "4 star", "count": 25000 },
+      { "name": "5 star", "count": 40000 }
+    ]
+  },
+  {
+    "image": "https://i.ibb.co.com/SgbrrBm/download-1.jpg",
+    "title": "Telegram",
+    "companyName": "Telegram Messenger LLP",
+    "id": 12,
+    "description": "Telegram is a cloud-based messaging app that provides fast and secure communication with end-to-end encryption. It offers features like group chats, voice calls, file sharing, and channels for broadcasting messages to large audiences.",
+    "size": 50,
+    "reviews": 800000,
+    "ratingAvg": 4.4,
+    "downloads": 5000000000,
+    "ratings": [
+      { "name": "1 star", "count": 5000 },
+      { "name": "2 star", "count": 7000 },
+      { "name": "3 star", "count": 15000 },
+      { "name": "4 star", "count": 12000 },
+      { "name": "5 star", "count": 25000 }
+    ]
+  }
+]
