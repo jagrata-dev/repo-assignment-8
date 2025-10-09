@@ -2,8 +2,22 @@ import React, { useEffect, useState } from "react";
 import download from "../assets/icon-downloads.png";
 import rating from "../assets/icon-ratings.png";
 import { toast } from "react-toastify";
+import useApps from "../Hooks/useApps";
+import LoadingSpinner from "./LoadingSpinner";
+import Loader2 from "./Loader2";
 
 const Installation = () => {
+  const [isLoading, setIsLoading] = useState(true);
+      
+        useEffect(() => {
+          const timer = setTimeout(() => {
+            setIsLoading(false);  
+          }, 1000);
+          return () => clearTimeout(timer);
+        }, []); 
+
+
+  const{loading} = useApps()
   const [saved, setSaved] = useState([]);
   const [order, setOrder] = useState("none");
 
@@ -31,7 +45,10 @@ const Installation = () => {
   };
 
   return (
-    <div className="max-w-[1600px] mx-auto">
+    <>
+    {
+      isLoading ? <Loader2></Loader2> :
+      <div className="max-w-[1600px] mx-auto">
       <div className="mt-10 mb-3">
         <p className="text-center font-bold text-3xl">Your Installed Apps</p>
         <p className="text-center">
@@ -55,7 +72,9 @@ const Installation = () => {
       </div>
 
       <div>
-        <div className="space-y-3">
+        {
+          loading ? <LoadingSpinner count={1}></LoadingSpinner>:
+          <div className="space-y-3">
           {sortedItem().map((p) => (
             <div className="shadow rounded-xl border p-5">
               <div className="flex justify-between items-center">
@@ -95,8 +114,11 @@ const Installation = () => {
             </div>
           ))}
         </div>
+        }
       </div>
     </div>
+    }
+    </>
   );
 };
 

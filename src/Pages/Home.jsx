@@ -1,17 +1,32 @@
-import React from "react";
+import React, { useEffect, useState } from "react";
 import playStore from "../assets/fi_16076057.png";
 import appStore from "../assets/Group.png";
 import Hero from "../assets/hero.png";
 import ProductsCard from "../Components/ProductsCard";
 import useApps from "../Hooks/useApps";
 import { Link } from "react-router";
+import LoadingSpinner from "./LoadingSpinner";
+import Loader2 from "./Loader2";
 
 const Home = () => {
-  const {products, loading, error} = useApps()
-  const slicedProducts = products.slice(0, 8)
+  const [isLoading, setIsLoading] = useState(true);
+  
+    useEffect(() => {
+      const timer = setTimeout(() => {
+        setIsLoading(false);  
+      }, 1000);
+      return () => clearTimeout(timer);
+    }, []); 
+
+
+  const { products, loading, error } = useApps();
+  const slicedProducts = products.slice(0, 8);
   console.log(products);
   return (
-    <div>
+    <>
+    {
+      isLoading ? <Loader2></Loader2> :
+      <div>
       <div className="mt-10">
         <p className="text-[72px] leading-tight font-bold text-center">
           We Build <br />{" "}
@@ -29,12 +44,20 @@ const Home = () => {
         </p>
       </div>
       <div className="flex justify-center gap-10">
-        <a target="_blank" href="https://play.google.com/store/games?hl=en" className="flex btn items-center gap-2">
+        <a
+          target="_blank"
+          href="https://play.google.com/store/games?hl=en"
+          className="flex btn items-center gap-2"
+        >
           {" "}
           <img src={playStore} alt="" /> Google Play
         </a>
 
-        <a target="_blank" href="https://www.apple.com/app-store/" className="flex btn items-center gap-2">
+        <a
+          target="_blank"
+          href="https://www.apple.com/app-store/"
+          className="flex btn items-center gap-2"
+        >
           {" "}
           <img src={appStore} alt="" /> App Store
         </a>
@@ -51,7 +74,9 @@ const Home = () => {
           <div className="flex justify-around">
             <div className="flex flex-col">
               <span className="text-[16px ] text-white">Total Downloads</span>
-              <span className="text-white  font-bold md:text-[60px]">29.6M</span>
+              <span className="text-white  font-bold md:text-[60px]">
+                29.6M
+              </span>
               <span className="text-[16px] text-white">
                 21% more than last month
               </span>
@@ -80,17 +105,23 @@ const Home = () => {
           Explore All Trending Apps on the Market developed by us
         </p>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
-          {slicedProducts.map((product) => (
-            <ProductsCard key={product.id} product={product}></ProductsCard>
-          ))}
-        </div>
+        {loading ? (
+          <LoadingSpinner></LoadingSpinner>
+        ) : (
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
+            {slicedProducts.map((product) => (
+              <ProductsCard key={product.id} product={product}></ProductsCard>
+            ))}
+          </div>
+        )}
 
         <div className="text-white mt-5 btn w-30 flex mx-auto font-bold bg-gradient-to-r mb-10 from-[#632EE3] to-[#9F62F2]">
           <Link to="/apps">See All</Link>
         </div>
       </div>
     </div>
+    }
+    </>
   );
 };
 

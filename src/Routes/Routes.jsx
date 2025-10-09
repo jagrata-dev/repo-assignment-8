@@ -6,6 +6,8 @@ import Apps from "../Pages/Apps";
 import Installation from "../Pages/Installation";
 import AppDetails from "../Pages/AppDetails";
 import AppsNotFound from "../Pages/AppsNotFound";
+import LoadingSpinner from "../Pages/LoadingSpinner";
+import { Suspense } from "react";
 
 const router = createBrowserRouter([
   {
