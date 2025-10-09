@@ -15,15 +15,29 @@ import {
   XAxis,
   YAxis,
 } from "recharts";
+import { setData } from "../Utils/localStorage";
+import { toast } from "react-toastify";
 
 const AppDetails = () => {
   const { products, loading } = useApps();
   const { id } = useParams();
   const [install, setInstall] = useState(true);
+  
+  useEffect(() =>{
+    const installed = () =>{
+    const savedList = JSON.parse(localStorage.getItem("Installed") || "[]");
+       const data = savedList.find((p) => p.id == Number(id));
+       console.log(data)
+       if(data){setInstall(false)}
+  }
+  installed()
+  }, [id])
+
+  const showToast = () =>{
+    toast("Installed Successfully")
+  }
 
   const product = products.find((p) => p.id === Number(id));
-  console.log(product);
-
   if (loading) return <p>Loading....</p>;
 
   const {
@@ -36,21 +50,7 @@ const AppDetails = () => {
     size,
     ratingAvg,
   } = product;
-
-  const handleAddToInstalled = () => {
-    setInstall(false);
-    const existingList = JSON.parse(localStorage.getItem("Installed"));
-    let updatedList = [];
-    if (existingList) {
-      const isDuplicate = existingList.some((p) => p.id === product.id);
-      if (isDuplicate) return;
-
-      updatedList = [...existingList, product];
-    } else {
-      updatedList.push(product);
-    }
-    localStorage.setItem("Installed", JSON.stringify(updatedList));
-  };
+  
 
   return (
     <div className="max-w-[1600px] mx-auto">
@@ -84,7 +84,9 @@ const AppDetails = () => {
             </div>
           </div>
           <button
-            onClick={() => handleAddToInstalled()}
+            onClick={() => {setData(product); showToast()
+              setInstall(false)
+            }}
             className="btn mt-3 text-white bg-[#00D390]"
           >
             {install ? "Install" : "Installed"} ({size} MB)
@@ -129,9 +131,9 @@ const AppDetails = () => {
 
       <div className="mt-10">
         <h1 className="text-3xl font-bold">Description</h1>
-        <p className="space-y-4 mt-4 mb-10">
-            {products.map((p) => <div>{p.description}</div>)}
-        </p>
+        <div className="space-y-4 mt-4 mb-10">
+            {products.map((p) => <div key={p.id} >{p.description}</div>)}
+        </div>
       </div>
     </div>
   );

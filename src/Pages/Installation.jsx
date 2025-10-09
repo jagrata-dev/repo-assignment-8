@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from "react";
 import download from "../assets/icon-downloads.png";
 import rating from "../assets/icon-ratings.png";
+import { toast } from "react-toastify";
 
 const Installation = () => {
   const [saved, setSaved] = useState([]);
@@ -22,6 +23,7 @@ const Installation = () => {
   };
 
   const handleToRemove = (id) => {
+    toast("Uninstalled Done!")
     const existingList = JSON.parse(localStorage.getItem("Installed"));
     let updatedList = existingList.filter(p => p.id !== id)
     setSaved(updatedList)

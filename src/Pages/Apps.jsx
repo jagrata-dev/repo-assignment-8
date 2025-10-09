@@ -2,6 +2,7 @@ import React, { useState } from "react";
 import useApps from "../Hooks/useApps";
 import ProductsCard from "../Components/ProductsCard";
 import searchIcon from '../assets/Group (2).png'
+import { Link } from "react-router";
 
 const Apps = () => {
   const { products} = useApps();
@@ -12,6 +13,7 @@ const Apps = () => {
         product.title.toLocaleLowerCase().includes(term)
       )
     : products;
+
     
   return (
     <div className="max-w-[1600px] mx-auto">
@@ -35,12 +37,18 @@ const Apps = () => {
           />
         </label>
       </div>
-
-      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
+      
+      {
+        searchedProducts.length === 0 ?(<div><p className="text-6xl mt-10 text-center">No Apps Found</p>
+          </div>
+        ) :
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
         {searchedProducts.map((product) => (
           <ProductsCard key={product.id} product={product}></ProductsCard>
         ))}
       </div>
+      }
+      
     </div>
   );
 };
