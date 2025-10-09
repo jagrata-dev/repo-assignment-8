@@ -4,6 +4,7 @@ import Errorpage from "../Pages/Errorpage";
 import Home from "../Pages/Home";
 import Apps from "../Pages/Apps";
 import Installation from "../Pages/Installation";
+import AppDetails from "../Pages/AppDetails";
 
  const router = createBrowserRouter([
   {
@@ -13,7 +14,7 @@ import Installation from "../Pages/Installation";
     children:[
         {
           index: true,
-          element: <Home></Home>
+          element: <Home></Home>,
         },
         {
           path: "/apps",
@@ -23,6 +24,10 @@ import Installation from "../Pages/Installation";
           path: "/installation",
           element: <Installation></Installation>
         },
+        {
+          path: "/product/:id",
+          element: <AppDetails></AppDetails>
+        }
     ]
   },
 ]);

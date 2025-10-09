@@ -1,6 +1,6 @@
 [
   {
-    "image": "https://i.ibb.co.com/Tq81qXq1/Facebook-Logo-2023.png",
+    "image": "https://i.ibb.co.com/JWRgB6z5/download.png",
     "title": "Facebook",
     "companyName": "Meta Platforms, Inc.",
     "id": 1,
@@ -8,7 +8,7 @@
     "size": 60,
     "reviews": 1000000,
     "ratingAvg": 4.2,
-    "downloads": 5000000000,
+    "downloads": 5000,
     "ratings": [
       { "name": "1 star", "count": 100000 },
       { "name": "2 star", "count": 150000 },
@@ -26,7 +26,7 @@
     "size": 100,
     "reviews": 2000000,
     "ratingAvg": 4.5,
-    "downloads": 10000000000,
+    "downloads": 10000,
     "ratings": [
       { "name": "1 star", "count": 50000 },
       { "name": "2 star", "count": 70000 },
@@ -44,7 +44,7 @@
     "size": 50,
     "reviews": 800000,
     "ratingAvg": 4.0,
-    "downloads": 3000000000,
+    "downloads": 3000,
     "ratings": [
       { "name": "1 star", "count": 20000 },
       { "name": "2 star", "count": 30000 },
@@ -54,7 +54,7 @@
     ]
   },
   {
-    "image": "https://i.ibb.co.com/DH44XLWz/download.jpg",
+    "image": "https://i.ibb.co.com/TMDNRfnt/download-2.jpg",
     "title": "Instagram",
     "companyName": "Meta Platforms, Inc.",
     "id": 4,
@@ -62,7 +62,7 @@
     "size": 80,
     "reviews": 1200000,
     "ratingAvg": 4.3,
-    "downloads": 5000000000,
+    "downloads": 5000,
     "ratings": [
       { "name": "1 star", "count": 30000 },
       { "name": "2 star", "count": 40000 },
@@ -72,7 +72,7 @@
     ]
   },
   {
-    "image": "https://i.ibb.co.com/yBPxJgcv/download-2.png",
+    "image": "https://i.ibb.co.com/dsLK9NZj/download-9.png",
     "title": "WhatsApp",
     "companyName": "Meta Platforms, Inc.",
     "id": 5,
@@ -80,7 +80,7 @@
     "size": 50,
     "reviews": 1500000,
     "ratingAvg": 4.4,
-    "downloads": 7000000000,
+    "downloads": 7000,
     "ratings": [
       { "name": "1 star", "count": 10000 },
       { "name": "2 star", "count": 15000 },
@@ -98,7 +98,7 @@
     "size": 70,
     "reviews": 1800000,
     "ratingAvg": 4.6,
-    "downloads": 8000000000,
+    "downloads": 8000,
     "ratings": [
       { "name": "1 star", "count": 5000 },
       { "name": "2 star", "count": 7000 },
@@ -108,7 +108,7 @@
     ]
   },
   {
-    "image": "https://i.ibb.co.com/pjQWxBBn/download-4.png",
+    "image": "https://i.ibb.co.com/3Ykc18mn/download-10.png",
     "title": "Snapchat",
     "companyName": "Snap Inc.",
     "id": 7,
@@ -116,7 +116,7 @@
     "size": 60,
     "reviews": 900000,
     "ratingAvg": 4.1,
-    "downloads": 3000000000,
+    "downloads": 3000,
     "ratings": [
       { "name": "1 star", "count": 15000 },
       { "name": "2 star", "count": 20000 },
@@ -134,7 +134,7 @@
     "size": 90,
     "reviews": 1100000,
     "ratingAvg": 4.2,
-    "downloads": 2000000000,
+    "downloads": 2000,
     "ratings": [
       { "name": "1 star", "count": 10000 },
       { "name": "2 star", "count": 15000 },
@@ -152,7 +152,7 @@
     "size": 80,
     "reviews": 1300000,
     "ratingAvg": 4.3,
-    "downloads": 4000000000,
+    "downloads": 4000,
     "ratings": [
       { "name": "1 star", "count": 20000 },
       { "name": "2 star", "count": 25000 },
@@ -162,7 +162,7 @@
     ]
   },
   {
-    "image": "https://i.ibb.co.com/VWX36Zcx/download-7.png",
+    "image": "https://i.ibb.co.com/chYDfBFd/download-5.jpg",
     "title": "Spotify",
     "companyName": "Spotify Technology S.A.",
     "id": 10,
@@ -170,7 +170,7 @@
     "size": 100,
     "reviews": 1400000,
     "ratingAvg": 4.5,
-    "downloads": 6000000000,
+    "downloads": 6000,
     "ratings": [
       { "name": "1 star", "count": 8000 },
       { "name": "2 star", "count": 10000 },
@@ -180,7 +180,7 @@
     ]
   },
   {
-    "image": "https://i.ibb.co.com/BYvx4KX/download-8.png",
+    "image": "https://i.ibb.co.com/5X8Qx8kW/download-6.jpg",
     "title": "Reddit",
     "companyName": "Advance Publications, Inc.",
     "id": 11,
@@ -188,7 +188,7 @@
     "size": 70,
     "reviews": 1000000,
     "ratingAvg": 4.0,
-    "downloads": 2000000000,
+    "downloads": 2000,
     "ratings": [
       { "name": "1 star", "count": 12000 },
       { "name": "2 star", "count": 15000 },
@@ -206,7 +206,7 @@
     "size": 50,
     "reviews": 800000,
     "ratingAvg": 4.4,
-    "downloads": 5000000000,
+    "downloads": 5000,
     "ratings": [
       { "name": "1 star", "count": 5000 },
       { "name": "2 star", "count": 7000 },

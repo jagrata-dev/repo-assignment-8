@@ -5,16 +5,16 @@ import Footer from "../Components/Footer";
 
 const MainLayout = () => {
   return (
-    <div>
+    <div className="flex flex-col min-h-screen">
       <div className="shadow">
-        <div className="max-w-[1400px] mx-auto">
+        <div>
           <NavBar></NavBar>
         </div>
       </div>
-      <div className="max-w-[1400px] mx-auto">
+      <div className="flex-1">
         <Outlet></Outlet>
       </div>
-      <div className="max-w-[1400px] mx-auto">
+      <div>
         <Footer></Footer>
       </div>
     </div>
