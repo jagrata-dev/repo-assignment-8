@@ -54,7 +54,7 @@ const AppDetails = () => {
 
   return (
     <div className="max-w-[1600px] mx-auto">
-      <div className="flex mt-15 items-center gap-10">
+      <div className="flex flex-col md:flex-row mt-15 items-center md:gap-10 gap-2">
         <div>
           <img className="w-[350px] h-[300px]" src={image} alt="" />
         </div>
