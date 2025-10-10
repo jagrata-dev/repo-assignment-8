@@ -3,7 +3,6 @@ import download from "../assets/icon-downloads.png";
 import rating from "../assets/icon-ratings.png";
 import { toast } from "react-toastify";
 import useApps from "../Hooks/useApps";
-import LoadingSpinner from "./LoadingSpinner";
 import Loader2 from "./Loader2";
 
 const Installation = () => {
@@ -72,8 +71,6 @@ const Installation = () => {
       </div>
 
       <div>
-        {
-          loading ? <LoadingSpinner count={1}></LoadingSpinner>:
           <div className="space-y-3">
           {sortedItem().map((p) => (
             <div className="shadow rounded-xl border p-5">
@@ -114,7 +111,6 @@ const Installation = () => {
             </div>
           ))}
         </div>
-        }
       </div>
     </div>
     }

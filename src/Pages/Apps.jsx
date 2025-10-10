@@ -3,7 +3,6 @@ import useApps from "../Hooks/useApps";
 import ProductsCard from "../Components/ProductsCard";
 import searchIcon from '../assets/Group (2).png'
 import { Link } from "react-router";
-import LoadingSpinner from "./LoadingSpinner";
 import Loader2 from "./Loader2";
 
 const Apps = () => {

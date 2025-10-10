@@ -5,7 +5,6 @@ import Hero from "../assets/hero.png";
 import ProductsCard from "../Components/ProductsCard";
 import useApps from "../Hooks/useApps";
 import { Link } from "react-router";
-import LoadingSpinner from "./LoadingSpinner";
 import Loader2 from "./Loader2";
 
 const Home = () => {
@@ -105,15 +104,12 @@ const Home = () => {
           Explore All Trending Apps on the Market developed by us
         </p>
 
-        {loading ? (
-          <LoadingSpinner></LoadingSpinner>
-        ) : (
+         
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
             {slicedProducts.map((product) => (
               <ProductsCard key={product.id} product={product}></ProductsCard>
             ))}
           </div>
-        )}
 
         <div className="text-white mt-5 btn w-30 flex mx-auto font-bold bg-gradient-to-r mb-10 from-[#632EE3] to-[#9F62F2]">
           <Link to="/apps">See All</Link>

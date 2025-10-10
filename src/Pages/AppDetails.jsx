@@ -23,6 +23,7 @@ const AppDetails = () => {
   const { id } = useParams();
   const [install, setInstall] = useState(true);
   
+  
   useEffect(() =>{
     const installed = () =>{
     const savedList = JSON.parse(localStorage.getItem("Installed") || "[]");
